@@ -1,0 +1,14 @@
+C:\Learning\C#\GuessNumber\bin\Debug\net10.0\GuessNumber.exe
+C:\Learning\C#\GuessNumber\bin\Debug\net10.0\GuessNumber.deps.json
+C:\Learning\C#\GuessNumber\bin\Debug\net10.0\GuessNumber.runtimeconfig.json
+C:\Learning\C#\GuessNumber\bin\Debug\net10.0\GuessNumber.dll
+C:\Learning\C#\GuessNumber\bin\Debug\net10.0\GuessNumber.pdb
+C:\Learning\C#\GuessNumber\obj\Debug\net10.0\GuessNumber.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learning\C#\GuessNumber\obj\Debug\net10.0\GuessNumber.AssemblyInfoInputs.cache
+C:\Learning\C#\GuessNumber\obj\Debug\net10.0\GuessNumber.AssemblyInfo.cs
+C:\Learning\C#\GuessNumber\obj\Debug\net10.0\GuessNumber.csproj.CoreCompileInputs.cache
+C:\Learning\C#\GuessNumber\obj\Debug\net10.0\GuessNumber.dll
+C:\Learning\C#\GuessNumber\obj\Debug\net10.0\refint\GuessNumber.dll
+C:\Learning\C#\GuessNumber\obj\Debug\net10.0\GuessNumber.pdb
+C:\Learning\C#\GuessNumber\obj\Debug\net10.0\GuessNumber.genruntimeconfig.cache
+C:\Learning\C#\GuessNumber\obj\Debug\net10.0\ref\GuessNumber.dll
